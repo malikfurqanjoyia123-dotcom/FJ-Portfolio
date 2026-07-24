@@ -1,0 +1,81 @@
+/* ===== Smooth Animation ===== */
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    animation: fadeIn 1s ease;
+}
+
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* ===== Navbar Hover ===== */
+
+.navbar a{
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    color:#00abf0;
+    transform:translateY(-3px);
+}
+
+
+/* ===== Buttons ===== */
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#00abf0;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+
+.btn:hover{
+    background:white;
+    color:#081b29;
+    transform:scale(1.05);
+}
+
+
+/* ===== Images ===== */
+
+.profile-img img{
+    transition:0.4s;
+}
+
+
+.profile-img img:hover{
+    transform:scale(1.05);
+}
+
+
+/* ===== Cards ===== */
+
+.card,
+.skill-box{
+    transition:0.3s;
+}
+
+
+.card:hover,
+.skill-box:hover{
+    transform:translateY(-10px);
+}
